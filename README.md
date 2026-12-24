@@ -1,5 +1,7 @@
 # Computational Techniques for Smart Manufacturing in Industry 5.0: Methods and Applications
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Editors · Kim Phuc Tran · Zhenglei He  
 CRC Press · 2025
 
